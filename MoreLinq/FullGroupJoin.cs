@@ -28,6 +28,8 @@ namespace MoreLinq
         /// </summary>
         /// <remarks>
         /// This operator uses deferred execution and streams the results.
+        /// An element from either sequence is ignored if the corresponding key selector
+        /// returns <see langword="null"/>.
         /// The results are yielded in the order of the elements found in the first sequence
         /// followed by those found only in the second. In addition, the callback responsible
         /// for projecting the results is supplied with sequences which preserve their source order.
@@ -55,6 +57,8 @@ namespace MoreLinq
         /// </summary>
         /// <remarks>
         /// This operator uses deferred execution and streams the results.
+        /// An element from either sequence is ignored if the corresponding key selector
+        /// returns <see langword="null"/>.
         /// The results are yielded in the order of the elements found in the first sequence
         /// followed by those found only in the second. In addition, the callback responsible
         /// for projecting the results is supplied with sequences which preserve their source order.
@@ -85,6 +89,8 @@ namespace MoreLinq
         /// </summary>
         /// <remarks>
         /// This operator uses deferred execution and streams the results.
+        /// An element from either sequence is ignored if the corresponding key selector
+        /// returns <see langword="null"/>.
         /// The results are yielded in the order of the elements found in the first sequence
         /// followed by those found only in the second. In addition, the callback responsible
         /// for projecting the results is supplied with sequences which preserve their source order.
@@ -115,6 +121,8 @@ namespace MoreLinq
         /// </summary>
         /// <remarks>
         /// This operator uses deferred execution and streams the results.
+        /// An element from either sequence is ignored if the corresponding key selector
+        /// returns <see langword="null"/>.
         /// The results are yielded in the order of the elements found in the first sequence
         /// followed by those found only in the second. In addition, the callback responsible
         /// for projecting the results is supplied with sequences which preserve their source order.
